@@ -1,0 +1,26 @@
+{
+  "business": {
+    "name": "Clínica Odontológica Sorriso & Saúde",
+    "niche": "odontologia",
+    "address": "Rua das Flores, 123, Sala 402 - Centro",
+    "phone": "+55 11 98888-7777",
+    "workingHours": {
+      "weekdays": { "start": "08:00", "end": "18:00" },
+      "saturday": { "start": "08:00", "end": "12:00" },
+      "sunday": null
+    },
+    "slotDurationMinutes": 60,
+    "services": [
+      { "id": "avaliacao", "name": "Avaliação Inicial & Checkup", "price": "Gratuita", "duration": 30 },
+      { "id": "limpeza", "name": "Limpeza & Profilaxia Completa", "price": "R$ 180,00", "duration": 60 },
+      { "id": "clareamento", "name": "Clareamento Dental a Laser", "price": "R$ 850,00", "duration": 60 },
+      { "id": "restauracao", "name": "Restauração em Resina", "price": "R$ 220,00", "duration": 45 },
+      { "id": "ortodontia", "name": "Manutenção Ortodôntica (Aparelho)", "price": "R$ 150,00", "duration": 30 }
+    ],
+    "faq": {
+      "convenio": "Trabalhamos no modelo particular e emitimos recibo detalhado para reembolso no seu plano de saúde.",
+      "pagamento": "Aceitamos Pix, cartão de crédito em até 6x sem juros e dinheiro.",
+      "estacionamento": "Possuímos convênio com o estacionamento Estapar ao lado do prédio."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "business": {
+    "name": "Glow Estética Avançada & Spa",
+    "niche": "estetica",
+    "address": "Av. Paulista, 1500, Bloco B - Bela Vista",
+    "phone": "+55 11 97777-6666",
+    "workingHours": {
+      "weekdays": { "start": "09:00", "end": "19:00" },
+      "saturday": { "start": "09:00", "end": "16:00" },
+      "sunday": null
+    },
+    "slotDurationMinutes": 60,
+    "services": [
+      { "id": "limpeza_pele", "name": "Limpeza de Pele Profunda com Fototerapia", "price": "R$ 160,00", "duration": 60 },
+      { "id": "botox", "name": "Aplicação de Toxina Botulínica (3 Regiões)", "price": "R$ 950,00", "duration": 45 },
+      { "id": "preenchimento", "name": "Preenchimento Labial 1ml", "price": "R$ 1.100,00", "duration": 60 },
+      { "id": "drenagem", "name": "Drenagem Linfática Corporal", "price": "R$ 130,00", "duration": 50 }
+    ],
+    "faq": {
+      "avaliacao": "A primeira consulta avaliativa é sem custo para montagem de protocolo personalizado.",
+      "pagamento": "Pix tem 5% de desconto. Cartão em até 10x sem juros."
+    }
+  }
+}

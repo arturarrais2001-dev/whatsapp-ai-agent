@@ -1,0 +1,23 @@
+{
+  "name": "whatsapp-ai-agent",
+  "version": "1.0.0",
+  "description": "Agente Autônomo de IA para Atendimento e Agendamento no WhatsApp para PMEs",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "simulate": "node src/simulator.js",
+    "test": "node --test test/full_flow.test.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "ai",
+    "gemini",
+    "chatbot",
+    "agendamento",
+    "pme",
+    "automation"
+  ],
+  "author": "Artur Arrais",
+  "license": "MIT"
+}

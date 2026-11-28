@@ -1,0 +1,24 @@
+{
+  "business": {
+    "name": "Barbearia Dom Artur",
+    "niche": "barbearia",
+    "address": "Rua dos Pinheiros, 880 - Pinheiros",
+    "phone": "+55 11 96666-5555",
+    "workingHours": {
+      "weekdays": { "start": "09:00", "end": "20:00" },
+      "saturday": { "start": "09:00", "end": "19:00" },
+      "sunday": null
+    },
+    "slotDurationMinutes": 45,
+    "services": [
+      { "id": "corte", "name": "Corte Moderno / Social (com lavagem)", "price": "R$ 55,00", "duration": 40 },
+      { "id": "barba", "name": "Barboterapia com Toalha Quente", "price": "R$ 45,00", "duration": 35 },
+      { "id": "combo", "name": "Combo Corte + Barboterapia", "price": "R$ 90,00", "duration": 60 },
+      { "id": "pigmentacao", "name": "Pigmentação de Barba", "price": "R$ 35,00", "duration": 25 }
+    ],
+    "faq": {
+      "bebidas": "Temos chopp gelado cortesia para todos os clientes em atendimento.",
+      "estacionamento": "Estacionamento conveniado em frente."
+    }
+  }
+}
